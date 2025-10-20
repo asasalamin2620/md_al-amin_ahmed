@@ -1,0 +1,184 @@
+  <!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Al-Amin — Personal Website</title>
+  <meta name="description" content="Personal website — portfolio, about, contact.">
+  <style>
+    /* A clean, traditional look: serif headings, restrained palette, readable layout */
+    :root{
+      --bg:#fbf9f6; /* warm paper */
+      --card:#ffffff;
+      --muted:#6b6b6b;
+      --accent:#1b4b72;
+      --accent-dark:#133a56;
+      --border:rgba(19,58,86,0.08);
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family: Georgia, 'Times New Roman', Times, serif;
+      background:var(--bg);
+      color:#222;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.55;
+      padding:30px 20px;
+    }
+    .container{max-width:980px;margin:0 auto}
+    header{display:flex;justify-content:space-between;align-items:center;padding:18px 22px;border-radius:12px;background:var(--card);box-shadow:0 6px 18px rgba(21,30,40,0.04);border:1px solid var(--border)}
+    .brand{display:flex;align-items:center;gap:14px}
+    .logo{width:56px;height:56px;border-radius:6px;background:linear-gradient(180deg,var(--accent),var(--accent-dark));display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:20px}
+    .brand h1{margin:0;font-size:20px;letter-spacing:0.4px}
+    .brand p{margin:0;font-size:13px;color:var(--muted)}
+    nav a{margin-left:14px;text-decoration:none;color:var(--accent);font-weight:600}
+
+    main{display:grid;grid-template-columns:1fr 360px;gap:22px;margin-top:22px}
+    .card{background:var(--card);padding:22px;border-radius:10px;border:1px solid var(--border);box-shadow:0 6px 18px rgba(18,24,30,0.03)}
+    .hero{padding:36px}
+    .hero h2{margin:0 0 8px 0;font-size:28px}
+    .hero p.lead{margin:0 0 18px 0;color:var(--muted);font-size:15px}
+    .skills{display:flex;gap:8px;flex-wrap:wrap}
+    .skill{padding:8px 10px;border-radius:8px;background:#f6f6f8;border:1px solid rgba(34,34,34,0.03);font-size:13px}
+
+    .about{margin-top:12px}
+    .portfolio-list{display:grid;grid-template-columns:1fr;gap:12px;margin-top:10px}
+    .project{display:flex;gap:14px;align-items:center}
+    .project .thumb{width:84px;height:56px;background:#eee;border-radius:6px;flex:0 0 84px}
+    .project h4{margin:0;font-size:16px}
+    .project p{margin:4px 0 0 0;color:var(--muted);font-size:13px}
+
+    aside .profile{display:flex;gap:14px;align-items:center}
+    .avatar{width:76px;height:76px;border-radius:8px;background:linear-gradient(180deg,var(--accent),var(--accent-dark));display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:24px}
+    .contact-list{margin-top:16px}
+    .contact-list a{display:block;text-decoration:none;padding:10px;border-radius:8px;border:1px solid var(--border);background:#fff;margin-bottom:8px;color:var(--accent);font-weight:600}
+
+    footer{margin-top:18px;text-align:center;color:var(--muted);font-size:13px}
+
+    /* responsive */
+    @media (max-width:900px){
+      main{grid-template-columns:1fr;}
+      header{flex-direction:column;align-items:flex-start;gap:10px}
+      nav{width:100%}
+    }
+
+    /* printable resume button */
+    .btn{display:inline-block;padding:10px 14px;border-radius:8px;text-decoration:none;background:var(--accent);color:#fff;font-weight:700}
+    .mutebtn{background:transparent;border:1px solid var(--border);color:var(--accent)}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">AA</div>
+        <div>
+          <h1>Al-Amin</h1>
+          <p>Web designer & developer — traditional, dependable craft</p>
+        </div>
+      </div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="card hero">
+        <h2>Assalamu alaikum — I'm Al‑Amin.</h2>
+        <p class="lead">I build simple, reliable websites the way they used to be built — clear structure, readable type, and long-lasting performance. If you want a clean personal or business site, start here.</p>
+
+        <div class="about">
+          <h3 id="about">About me</h3>
+          <p>I have experience designing and developing websites using plain HTML, CSS and minimal JavaScript. I value sensible layout, accessibility, and sites that stand the test of time.</p>
+
+          <h4 style="margin-top:12px">Skills</h4>
+          <div class="skills">
+            <div class="skill">HTML</div>
+            <div class="skill">CSS</div>
+            <div class="skill">JavaScript</div>
+            <div class="skill">Responsive Design</div>
+            <div class="skill">WordPress</div>
+          </div>
+
+          <h4 style="margin-top:18px">Selected work</h4>
+          <div id="portfolio" class="portfolio-list">
+            <div class="project card">
+              <div class="thumb" aria-hidden></div>
+              <div>
+                <h4>Local Business Site</h4>
+                <p>Simple brochure site with contact form and service list.</p>
+              </div>
+            </div>
+
+            <div class="project card">
+              <div class="thumb" aria-hidden></div>
+              <div>
+                <h4>Personal Blog</h4>
+                <p>Fast, minimalist blog using static HTML and clean typography.</p>
+              </div>
+            </div>
+
+          </div>
+
+          <p style="margin-top:16px">Want to see any of these as full case studies or get the site files? Use the contact form to request code or a demo.</p>
+        </div>
+
+      </section>
+
+      <aside>
+        <div class="card">
+          <div class="profile">
+            <div class="avatar">AA</div>
+            <div>
+              <strong>Al‑Amin</strong>
+              <div style="color:var(--muted);font-size:13px">Website designer & developer</div>
+            </div>
+          </div>
+
+          <div class="contact-list" id="contact">
+            <a href="mailto:yourname@example.com">Email: yourname@example.com</a>
+            <a href="#" class="mutebtn">Download CV (PDF)</a>
+            <a href="#">LinkedIn</a>
+            <a href="#">GitHub</a>
+          </div>
+
+          <div style="margin-top:12px">
+            <a class="btn" id="printBtn" href="#">Print / Save as PDF</a>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:12px">
+          <h4>Quick details</h4>
+          <p style="margin:6px 0 0 0;color:var(--muted)">Location: Mymensingh, Bangladesh</p>
+          <p style="margin:6px 0 0 0;color:var(--muted)">Availability: Freelance</p>
+        </div>
+      </aside>
+    </main>
+
+    <footer>
+      <small>© <span id="year"></span> Al‑Amin. Built with care and old-fashioned craftsmanship.</small>
+    </footer>
+  </div>
+
+  <script>
+    // small behaviors
+    document.getElementById('year').textContent = new Date().getFullYear();
+    document.getElementById('printBtn').addEventListener('click', function(e){
+      e.preventDefault();
+      window.print();
+    });
+
+    // Helper: fill contact links with placeholders if user wants quick edit
+    (function(){
+      const mail = 'asasalamin2620@gmail.com';
+      const emailEl = document.querySelector('.contact-list a[href^="mailto:"]');
+      emailEl.href = 'mailto:' + mail;
+      emailEl.textContent = 'Email: ' + mail;
+    })();
+  </script>
+</body>
+</html>
